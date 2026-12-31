@@ -80,5 +80,5 @@ Parte dos projetos encontra-se em desenvolvimento ou em ambientes privados para 
 
 Belém - Pará - Brasil
 
-- LinkedIn: [Meu perfil profissional](INSIRA_AQUI_SEU_LINKEDIN)
+- LinkedIn: [Meu perfil profissional](https://www.linkedin.com/in/georgenor-almeida/)
 - Instagram: [@georgenor.tech](https://www.instagram.com/georgenor.tech/)
